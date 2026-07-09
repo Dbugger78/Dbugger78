@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 Hi, I'm Atul. I'm a programmer who has a passion for computer science and loves experimenting with different development tools. 
 
-###  Tech Stack & Languages
+###  Languages I'm working on
 
 * **Core Languages:** Python & Rust
 * **Secondary & Web:** C#, HTML, CSS
@@ -25,11 +25,11 @@ Hi, I'm Atul. I'm a programmer who has a passion for computer science and loves 
 ###  What I'm Up To
 *  Working on personal projects to test out code architecture.
 *  Keeping sharp with Rust and exploring new frameworks.
-*  Woring on making a pyhtonic style object oreiented programming library in rust.
+*  Woring on making a pythonic style object oriented programming library in rust.
 
 ### Collaboration
-*I would love to be part of any project you need doing and would be willing to sacrafice alot of time and effort for such project.
-*If you have any app ideas then I would love to help !
+* I would love to be part of any project you need doing and would be willing to sacrafice alot of time and effort for such project.
+* If you have any app ideas then I would love to help !
 
 
 ### You can contact me at
